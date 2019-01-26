@@ -18,10 +18,10 @@ Some related works are:
 * add timestamp
 * ...
 
-## Stringify
+## Stringifying
 
 Receiving the object built in the previous phase, it would be stringify to a json string.
 
-## Print
+## Printing
 
 Receiving the json string, in this phase, it would be finally print to the proper output stream.
