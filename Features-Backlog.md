@@ -4,7 +4,7 @@
 * ~~custom printer~~
 * ~~print level control~~
 * trace info control
-* timestamp control
+* ~~timestamp control~~
 * meta data
 * derive logger
 * ~~predefined stringifiers~~
