@@ -4,8 +4,8 @@
 * ~~custom printer~~
 * ~~print level control~~
 * ~~timestamp control~~
-* meta data
-* derive logger
+* ~~meta data~~
+* ~~derive logger~~
 * ~~predefined stringifiers~~
   * ~~unsafe concise~~
   * ~~unsafe pretty~~
