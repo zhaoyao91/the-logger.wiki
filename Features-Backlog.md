@@ -3,7 +3,6 @@
 * ~~custom stringifier~~
 * ~~custom printer~~
 * ~~print level control~~
-* trace info control
 * ~~timestamp control~~
 * meta data
 * derive logger
